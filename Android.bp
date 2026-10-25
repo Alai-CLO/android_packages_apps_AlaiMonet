@@ -8,7 +8,7 @@ package {
 }
 
 android_app {
-    name: "LunarisMonet",
+    name: "AlaiMonet",
     manifest: "AndroidManifest.xml",
     defaults: ["platform_app_defaults"],
     srcs: ["src/**/*.kt"],
@@ -17,7 +17,7 @@ android_app {
     platform_apis: true,
     privileged: true,
     system_ext_specific: true,
-    required: ["privapp-permissions-lunarismonet"],
+    required: ["privapp-permissions-alaimonet"],
     optimize: { enabled: true },
     static_libs: [
         "ax_compose",
@@ -44,9 +44,9 @@ android_app {
 }
 
 prebuilt_etc {
-    name: "privapp-permissions-lunarismonet",
+    name: "privapp-permissions-alaimonet",
     system_ext_specific: true,
-    src: "privapp-permissions-lunarismonet.xml",
+    src: "privapp-permissions-alaimonet.xml",
     sub_dir: "permissions",
     filename_from_src: true,
 }
